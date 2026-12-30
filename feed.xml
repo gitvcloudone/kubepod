@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>KubePod</title>
+  <link>https://kubepod.com/</link>
+  <atom:link href="https://kubepod.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>David Chung on AI, cloud and infrastructure</description>
+  <language>en-us</language>
+  <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <image><url>https://kubepod.com/kubepod_button.png</url><title>KubePod</title><link>https://kubepod.com/</link></image>
+  <item>
+    <title>VCF 9.1.2: what&#x27;s new and what to watch out for</title>
+    <link>https://kubepod.com/articles/vcf-9-1-2-deep-dive/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/vcf-9-1-2-deep-dive/</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category><category>AI</category>
+    <description>A component by component look at VCF 9.1.2, the certificate trust change that can break working endpoints, the patch order rules, and the known issues worth reading before your maintenance window.</description>
+  </item>
+  <item>
+    <title>Memory tiering in VCF 9.1: Deep Dive</title>
+    <link>https://kubepod.com/articles/vcf-memory-tiering/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/vcf-memory-tiering/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category>
+    <description>Memory is what decides the host count in most VMware designs, and DRAM is the most expensive part of a server. Memory tiering in VCF 9 puts cold memory pages on a local NVMe drive so a host can offer up to twice its DRAM at the default ratio. Here&#x27;s how it works, what changed in 9.1, where it fits, what it really saves, and the hard limits on drives, sizes and workloads.</description>
+  </item>
+  <item>
+    <title>AI found weaknesses in the cryptography behind the internet: what OpenAI, Anthropic and the cloud providers are saying</title>
+    <link>https://kubepod.com/articles/ai-cryptography-warnings/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/ai-cryptography-warnings/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <category>AI</category><category>Tech</category>
+    <description>In one week, the NSA warned about AI-found weaknesses in today&#x27;s encryption, nine tech companies backed a faster move to post-quantum cryptography, Chrome set a date to distrust P-256 certificate authorities, and OpenAI and Anthropic confirmed their unreleased models found the flaws. Here&#x27;s what was actually said, what&#x27;s affected, and what to do about it.</description>
+  </item>
+  <item>
+    <title>Ollama 0.40.21 adds Blackwell support on Windows on Arm and a newer llama.cpp</title>
+    <link>https://kubepod.com/updates/#ollama-0-40-21</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#ollama-0-40-21</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <category>AI</category>
+    <description>Ollama, the easiest way I know to run open models on your own machine, released version 0.40.21 today. It&#x27;s a small maintenance release: the CUDA build for Windows on Arm now includes sm120, the compute target for Nvidia&#x27;s Blackwell GPUs, llama.cpp moves to build b12973, and the licenses field…</description>
+  </item>
+  <item>
+    <title>VCF Operations Content Builder drafts management packs for third-party gear</title>
+    <link>https://kubepod.com/updates/#vcf-ops-content-builder</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-ops-content-builder</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category><category>AI</category>
+    <description>A management pack is what teaches VCF Operations how to monitor something it does not natively understand, such as a server&#x27;s out-of-band controller. Writing one has meant reading the vendor&#x27;s API documentation and scripting the collection by hand, which is why a lot of third-party hardware ends up…</description>
+  </item>
+  <item>
+    <title>HCX 9.1.2 and 4.11.6 are now available on VMware Cloud on AWS</title>
+    <link>https://kubepod.com/updates/#vmc-hcx-9-1-2</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vmc-hcx-9-1-2</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>HCX, the tool used to move VMs between an on-premises environment and a cloud SDDC, has two new versions on VMware Cloud on AWS. HCX 9.1.2 lets you pair an on-premises VCF 9.x environment with a version 1.26 SDDC. HCX 4.11.6 is a maintenance release with fixes and enhancements across datapath…</description>
+  </item>
+  <item>
+    <title>VCF 9.1.2 for automation: 65 new APIs, PowerCLI, the SDKs and the vSphere Terraform provider</title>
+    <link>https://kubepod.com/updates/#vcf-9-1-2-sdk-powercli-terraform</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-9-1-2-sdk-powercli-terraform</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category>
+    <description>VCF 9.1.2 shipped on November 24 with AI quickstarts, GitOps and vSAN object storage. The automation side of the release got less attention, but it&#x27;s where the changes most likely to break an existing script are. This is a rundown of what changed in the APIs, PowerCLI, the SDKs and the vSphere…</description>
+  </item>
+  <item>
+    <title>Deploying Amazon EVS with an AI agent: a hands-on guide to the EVS Agent Skill</title>
+    <link>https://kubepod.com/articles/evs-agent-skill/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/evs-agent-skill/</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category><category>AI</category>
+    <description>The Amazon EVS Agent Skill turns the EVS Deployment Orchestrator into a guided conversation: your AI agent checks your account, writes and validates the blueprint, waits for your approval, then launches and watches a full VCF 9 deployment. Here&#x27;s how it works, step by step, with the commands behind each phase.</description>
+  </item>
+  <item>
+    <title>VMware HyperArmor is now generally available</title>
+    <link>https://kubepod.com/updates/#vmware-hyperarmor-ga</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vmware-hyperarmor-ga</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category>
+    <description>VMware HyperArmor is now generally available. It&#x27;s a security layer for the ESX hypervisor in VCF and VVF environments, first announced in October, and it protects the host itself rather than the VMs running on it. It works with ESX 8.x and later, so it covers vSphere 8 hosts that haven&#x27;t moved to…</description>
+  </item>
+  <item>
+    <title>VMware Cloud on AWS or Amazon Elastic VMware Service: choosing the right service</title>
+    <link>https://kubepod.com/articles/vmc-or-evs/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/vmc-or-evs/</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Both run VMware on bare-metal EC2 hosts, but they&#x27;re different operating models. VMC is a service Broadcom runs for you, and EVS is VCF you run yourself in your own VPC. Here&#x27;s when each one fits and how I&#x27;d decide.</description>
+  </item>
+  <item>
+    <title>SAP HANA on VCF 9.1 now supported with vSAN ESA compression and encryption</title>
+    <link>https://kubepod.com/updates/#vcf-9-1-sap-hana-esa</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-9-1-sap-hana-esa</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category>
+    <description>SAP has granted support for running SAP HANA on VCF 9.1 with vSAN 9.1 ESA native datastore compression, with or without data-at-rest encryption. ESA is the Express Storage Architecture, the single-tier vSAN design, unlike the cache-plus-capacity disk groups of the original architecture (OSA). These…</description>
+  </item>
+  <item>
+    <title>AVS, GCVE and OCVS are now bring-your-own-license, and Amazon EVS always was</title>
+    <link>https://kubepod.com/articles/vmware-cloud-byol-deadlines/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/vmware-cloud-byol-deadlines/</guid>
+    <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>AVS, GCVE and OCVS have all moved to customer-bought VCF licenses, and Amazon EVS has required them since launch. Here are the dates, how each one counts what you owe, and what I&#x27;d check first.</description>
+  </item>
+  <item>
+    <title>VCF 9.1.2 is out</title>
+    <link>https://kubepod.com/updates/#vcf-9-1-2</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-9-1-2</guid>
+    <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category><category>AI</category>
+    <description>Broadcom shipped VCF 9.1.2 today. Most of it is about getting AI and Kubernetes platforms running faster, plus two features moving from tech preview to GA. Quickstarts. Some background: Supervisor is the Kubernetes control plane built into vSphere, and VKS (vSphere Kubernetes Service) uses it to…</description>
+  </item>
+  <item>
+    <title>Google Cloud VMware Engine goes BYOL-only on June 30, 2027</title>
+    <link>https://kubepod.com/updates/#gcve-mandatory-byol</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#gcve-mandatory-byol</guid>
+    <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Google Cloud VMware Engine (GCVE) has set the end date for included VMware licenses: June 30, 2027. You haven&#x27;t been able to add license-included usage since October 15, 2025. Pay-as-you-go nodes that still use included licenses need a valid VCF key from Broadcom registered before July 1, 2027…</description>
+  </item>
+  <item>
+    <title>Amazon EVS, one year in</title>
+    <link>https://kubepod.com/articles/amazon-evs-one-year-in/</link>
+    <guid isPermaLink="true">https://kubepod.com/articles/amazon-evs-one-year-in/</guid>
+    <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Amazon EVS went GA a little over a year ago. Here&#x27;s what changed since, what I think matters most, and what to look at if you&#x27;re planning a move.</description>
+  </item>
+  <item>
+    <title>SDDC 1.26v5 is the new default build</title>
+    <link>https://kubepod.com/updates/#vmc-1-26v5</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vmc-1-26v5</guid>
+    <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>SDDC 1.26v5 is now the default build for new VMware Cloud on AWS SDDCs and upgrades. It&#x27;s a security patch release with no new features. If you track SDDC versions for compliance, note it; otherwise it&#x27;ll arrive with your normal upgrade schedule.</description>
+  </item>
+  <item>
+    <title>You can now raise the Elastic DRS storage warning</title>
+    <link>https://kubepod.com/updates/#vmc-edrs-storage-threshold</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vmc-edrs-storage-threshold</guid>
+    <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>You can now raise the Elastic DRS storage warning on VMware Cloud on AWS from 65% up to 75%. What Elastic DRS does. Elastic DRS watches each cluster&#x27;s CPU, memory and storage and adds or removes hosts based on policy. Storage is the one with a hard edge: vSAN needs free space for rebuilds and…</description>
+  </item>
+  <item>
+    <title>Amazon EVS gets r7i hosts, external principal storage and an Agent Skill</title>
+    <link>https://kubepod.com/updates/#evs-r7i-external-storage-agent-skill</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#evs-r7i-external-storage-agent-skill</guid>
+    <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category><category>AI</category>
+    <description>Amazon EVS now supports r7i.metal-24xl and r7i.metal-48xl hosts for VCF 9.x, external principal storage on Amazon FSx for NetApp ONTAP, and an Agent Skill for AI assistants. r7i hosts. These are memory-optimized hosts on 4th Gen Intel Xeon (Sapphire Rapids): r7i.metal-24xl: 48 cores, 768 GiB…</description>
+  </item>
+  <item>
+    <title>vSphere Express, Live Recovery and DR built into VCF</title>
+    <link>https://kubepod.com/updates/#vcf-portfolio-update</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-portfolio-update</guid>
+    <pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category>
+    <description>Broadcom announced three changes to the VCF portfolio in early November. vSphere Express. A new entry edition built on vSphere 9, for customers with up to 128 cores across all their environments. It includes vMotion, High Availability (VMs restart on another host if one fails), the Distributed…</description>
+  </item>
+  <item>
+    <title>Azure VMware Solution is moving to VCF 9.1, and only with your own license</title>
+    <link>https://kubepod.com/updates/#avs-vcf-9-1-byol</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#avs-vcf-9-1-byol</guid>
+    <pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Azure VMware Solution (AVS) private clouds run vSphere 8 and NSX 4 today, and they&#x27;re moving to VMware Cloud Foundation 9.1. This isn&#x27;t GA yet. The integration is still being finished, the planning page will keep changing until it ships, and the planned build is VCF 9.1.2. For what 9.1 itself adds…</description>
+  </item>
+  <item>
+    <title>VMware Cloud on AWS SDDCs will move to version 9.1</title>
+    <link>https://kubepod.com/updates/#vmc-sddc-upgrade-to-9-1</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vmc-sddc-upgrade-to-9-1</guid>
+    <pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>The SDDC software on VMware Cloud on AWS is being upgraded to version 9.1. This is an upgrade of the SDDC software components themselves, not another 1.26 release. Broadcom is still finalizing feature details and will share them in later communications. The rollout comes in three phases, and the…</description>
+  </item>
+  <item>
+    <title>VMware Telco Cloud Platform SKUs end, VCF Telco takes over</title>
+    <link>https://kubepod.com/updates/#vcf-telco-tcp-eoa</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-telco-tcp-eoa</guid>
+    <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category>
+    <description>Standalone VMware Telco Cloud Platform (TCP) licensing SKUs reached end of availability on November 2, 2026. Telco deployments are now licensed under the standard VMware Cloud Foundation (VCF) SKU, using the name VCF Telco. TCP was a separate, telecom-focused bundle with its own standalone SKU…</description>
+  </item>
+  <item>
+    <title>Google Cloud adds a self-managed VCF 9 option next to VMware Engine</title>
+    <link>https://kubepod.com/updates/#gcve-vmware-solution-ga</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#gcve-vmware-solution-ga</guid>
+    <pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Google Cloud now has two separate ways to run VMware, and it&#x27;s worth keeping them apart. Google Cloud VMware Engine (GCVE) is the managed service. Google runs and patches it on ve1 and ve2 nodes, it runs VCF 5.2, and you get role-based vCenter admin rights. The new one, VMware solution on Google…</description>
+  </item>
+  <item>
+    <title>Amazon EVS adds Osaka, Taipei, Spain and Tel Aviv</title>
+    <link>https://kubepod.com/updates/#evs-regions-sep</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#evs-regions-sep</guid>
+    <pubDate>Thu, 10 Sep 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Amazon EVS added four more Regions: Asia Pacific (Osaka), Asia Pacific (Taipei), Europe (Spain) and Israel (Tel Aviv). Count December&#x27;s seven and July&#x27;s three, and that&#x27;s fourteen new Regions in under a year. EVS environments live in a single Availability Zone, so resilience against a Regional…</description>
+  </item>
+  <item>
+    <title>VCF 9.1.1 lands the week of VMware Explore</title>
+    <link>https://kubepod.com/updates/#vcf-9-1-1</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vcf-9-1-1</guid>
+    <pubDate>Thu, 03 Sep 2026 12:00:00 +0000</pubDate>
+    <category>VMware</category><category>AI</category>
+    <description>VCF 9.1.1 shipped the same week as VMware Explore in Las Vegas. Most of what&#x27;s new is aimed at private AI and platform teams. Multi-tenant model sharing. In VCF Private AI Services, one AI model deployment can now be shared by several tenants or business units. Each gets controlled access to the…</description>
+  </item>
+  <item>
+    <title>i7i.metal-48xl and the EVS Deployment Orchestrator</title>
+    <link>https://kubepod.com/updates/#evs-i7i-48xl-edo</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#evs-i7i-48xl-edo</guid>
+    <pubDate>Thu, 27 Aug 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Two launches landed around Amazon EVS&#x27;s first birthday: a bigger i7i host, and a tool that deploys a full VCF 9 environment from one CloudFormation stack. i7i.metal-48xl. It&#x27;s double the 24xl: 96 physical cores on 5th Gen Intel Xeon, 1,536 GiB of memory, twelve 3.75 TB NVMe drives and 100 Gbps of…</description>
+  </item>
+  <item>
+    <title>Three good reads: NSX Federation, DR and memory tiering on EVS</title>
+    <link>https://kubepod.com/updates/#evs-design-deep-dives</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#evs-design-deep-dives</guid>
+    <pubDate>Fri, 21 Aug 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>In one week in August, AWS published three design posts for Amazon EVS. Together they cover the questions that come up once a migration is done. NSX Federation (Aug 18). Federation joins several NSX deployments under one Global Manager. You define segments, gateways and distributed firewall rules…</description>
+  </item>
+  <item>
+    <title>Azure VMware Solution license dates and core counts for portable VCF</title>
+    <link>https://kubepod.com/updates/#avs-portable-vcf-licensing</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#avs-portable-vcf-licensing</guid>
+    <pubDate>Mon, 17 Aug 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Since November 1, 2025, new Azure VMware Solution nodes come without a VCF license. You buy the VCF subscription from Broadcom and register it on the private cloud. That model is portable VCF, also known as BYOL. On August 17 a single licensing reference was published that puts the rules, dates and…</description>
+  </item>
+  <item>
+    <title>SDDC 1.26v4 is the new default build</title>
+    <link>https://kubepod.com/updates/#vmc-1-26v4</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#vmc-1-26v4</guid>
+    <pubDate>Mon, 03 Aug 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>SDDC 1.26v4 is now the default build for new VMware Cloud on AWS SDDCs and upgrades. It&#x27;s a security patch release with no new features and nothing to configure. Existing SDDCs pick it up through the normal upgrade schedule.</description>
+  </item>
+  <item>
+    <title>Amazon EVS arrives in Seoul, Zurich and Stockholm</title>
+    <link>https://kubepod.com/updates/#evs-regions-jul</link>
+    <guid isPermaLink="true">https://kubepod.com/updates/#evs-regions-jul</guid>
+    <pubDate>Thu, 23 Jul 2026 12:00:00 +0000</pubDate>
+    <category>Hyperscalers</category><category>VMware</category>
+    <description>Amazon EVS is now in Asia Pacific (Seoul), Europe (Zurich) and Europe (Stockholm), with every existing feature, VCF 9.0 and 9.1 included. All three matter for data residency. Korea, Switzerland and Sweden each have customers, often in financial services and the public sector, whose data has to stay…</description>
+  </item>
+</channel>
+</rss>
